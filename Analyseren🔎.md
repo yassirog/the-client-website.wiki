@@ -1,3 +1,7 @@
+# Analyseren
+
+Tijdens het analyseren was ik er jammer genoeg niet bij dus werk ik als een individu.
+
 ## Projectboard en planning
 Wij hebben drie weken de tijd gekregen om aan ons project te werken, aan de hand van dit heb ik bedacht
 wat de planning wordt en wanneer ik ga werken aan mij taken

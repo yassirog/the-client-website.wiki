@@ -1,5 +1,4 @@
 # Analyseren
-
 Tijdens het analyseren was ik er jammer genoeg niet bij dus werk ik als een individu.
 
 ## Projectboard en planning

@@ -1,9 +1,9 @@
 Welkom bij the-client-website wiki! Bekijk hier de inhoudsopgave 👀
 
-[Analyseren🔎](https://github.com/RukiyaTossou/your-tribe-squad-page/wiki/Analyseren%F0%9F%94%8E)
+[Analyseren🔎](hhttps://github.com/yassirog/the-client-website/wiki/Analyseren%F0%9F%94%8E)
 
-[Ontwerpen✏](https://github.com/RukiyaTossou/your-tribe-squad-page/wiki/Ontwerpen%E2%9C%8F)
+[Ontwerpen✏](https://github.com/yassirog/the-client-website/wiki/Ontwerpen%E2%9C%8F)
 
-[Bouwen🛠](https://github.com/RukiyaTossou/your-tribe-squad-page/wiki/Bouwen%F0%9F%9B%A0)
+[Bouwen🛠](https://github.com/yassirog/the-client-website/wiki/Bouwen%F0%9F%9B%A0)
 
-[Integreren📥](https://github.com/RukiyaTossou/your-tribe-squad-page/wiki/Integreren%F0%9F%93%A5)
+[Integreren📥](https://github.com/yassirog/the-client-website/wiki/Integreren%F0%9F%93%A5)

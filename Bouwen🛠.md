@@ -2,6 +2,7 @@
 Hieronder staan de afgesproken code conventies
 
 * Alle classes in engels
-* Mobile first
-* Custom properties (kleuren + font-sizes)
+* 1 wit regel
+* Spatie na propertie naam in CSS
+* Inspringen met TAB
 * Fonts word gemaakt met px

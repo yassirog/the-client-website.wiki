@@ -11,11 +11,3 @@ Daarna was mijn planning om elke dag te werken aan de code.
 
 ## Debriefing
 [Hier](https://docs.google.com/document/d/13QpT-Xymnol-0blZH_ZopwMdZrR0uiAbwbhbddYljFA/edit#heading=h.5ktxsrrd7q8v) een linkje naar onze PDF
-
-## Code conventies
-Hieronder staan de afgesproken code conventies
-
-* Alle classes in engels
-* Mobile first
-* Custom properties (kleuren + font-sizes)
-* Fonts word gemaakt met em

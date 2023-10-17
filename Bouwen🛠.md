@@ -2,6 +2,13 @@
 
 Voor deze opdracht heb ik de taak gekregen om 1 pagina te maken waarbij je een mooie pagina hebt waarin je je opgeslagen huizen kunt zien met bijvoorebeeld filters naar keuze. 
 
+## Products
+Ik heb grid gebruikt om het responsive te maken. Als er sprake is van een kleinere beeld zullen er maar bijvoorbeeld 2 huizen naast elkaar te zien zijn, maar bij een normale scherm van 1920 pixels breed zullen er 4 huizen naast elkaar te zien zijn.
+
+```green
+              <div id="products"></div>
+```
+
 ## JS DIV
 Ik heb gebruik gemaakt van javascript om een div op te vullen, als er een huis was werd het in de div toegevoegd met de naam, prijs, vierkantemeters en aantal slaapkamers.
 

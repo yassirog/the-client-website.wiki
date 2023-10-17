@@ -9,6 +9,16 @@ Ik heb grid gebruikt om het responsive te maken. Als er sprake is van een kleine
               <div id="products"></div>
 ```
 
+```css
+  #products {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    grid-column-gap: 1em;
+    margin-left: 1em;
+    margin-right: 1em;
+  }
+```
+
 ## JS DIV
 Ik heb gebruik gemaakt van javascript om een div op te vullen, als er een huis was werd het in de div toegevoegd met de naam, prijs, vierkantemeters en aantal slaapkamers.
 

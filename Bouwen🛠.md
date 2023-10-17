@@ -5,14 +5,14 @@ Voor deze opdracht heb ik de taak gekregen om 1 pagina te maken waarbij je een m
 ## Products
 Ik heb grid gebruikt om het responsive te maken. Als er sprake is van een kleinere beeld zullen er maar bijvoorbeeld 2 huizen naast elkaar te zien zijn, maar bij een normale scherm van 1920 pixels breed zullen er 4 huizen naast elkaar te zien zijn.
 
-```js
+```html
               <div id="products"></div>
 ```
 
 ## JS DIV
 Ik heb gebruik gemaakt van javascript om een div op te vullen, als er een huis was werd het in de div toegevoegd met de naam, prijs, vierkantemeters en aantal slaapkamers.
 
-```ruby
+```js
 for (let i of products.data) {
 
   let card = document.createElement("div");

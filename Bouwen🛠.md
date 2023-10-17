@@ -4,7 +4,8 @@ Voor deze opdracht heb ik de taak gekregen om 1 pagina te maken waarbij je een m
 
 ## JS DIV
 Ik heb gebruik gemaakt van javascript om een div op te vullen, als er een huis was werd het in de div toegevoegd met de naam, prijs, vierkantemeters en aantal slaapkamers.
-for (let i of products.data) {
+
+`for (let i of products.data) {
   //Create Card
   let card = document.createElement("div");
   //Card should have category and should stay hidden initially
@@ -44,7 +45,7 @@ for (let i of products.data) {
   slaapkamers.innerText = i.slaapkamers + " slaapkamers";
   container.appendChild(slaapkamers);
   card.appendChild(container);
-  document.getElementById("products").appendChild(card);
+  document.getElementById("products").appendChild(card);`
 
 ## Code conventies
 Hieronder staan de afgesproken code conventies

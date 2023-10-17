@@ -5,7 +5,7 @@ Voor deze opdracht heb ik de taak gekregen om 1 pagina te maken waarbij je een m
 ## Products
 Ik heb grid gebruikt om het responsive te maken. Als er sprake is van een kleinere beeld zullen er maar bijvoorbeeld 2 huizen naast elkaar te zien zijn, maar bij een normale scherm van 1920 pixels breed zullen er 4 huizen naast elkaar te zien zijn.
 
-```diff
+```js
               <div id="products"></div>
 ```
 

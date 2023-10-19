@@ -8,7 +8,9 @@ Toen we binnenkwamen werden we gelijk doorgestuurd naar een vergaderruimte en mo
 Mijn feedback die ik heb gekregen is
 
 Top:
+
 * Goed en vlot gewerkt
+
 * Extra goed door JS (Hierdoor hadden ze een beeld wat mijn knopjes etc deden)
 
 Tip: 

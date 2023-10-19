@@ -12,4 +12,4 @@ Top:
 * Extra goed door JS (Hierdoor hadden ze een beeld wat mijn knopjes etc deden)
 
 Tip: 
-* Neem nog een User 
+* Neem nog een User Storie om te verwerken in je site

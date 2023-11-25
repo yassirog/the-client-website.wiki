@@ -74,3 +74,37 @@ Hieronder staan de afgesproken code conventies
 * Spatie na propertie naam in CSS
 * Kebab case gebruiken -- [Referentie Kebab case](https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Writing_style_guide/Code_style_guide/HTML#class_and_id_names)
 * Fonts word gemaakt met px
+
+
+Bewijs van Code conventies:
+
+```
+.nav__links a,
+  .cta,
+  .overlay__content a {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    color: #edf0f1;
+    text-decoration: none;
+    background-color: #fbb024;
+    padding: 10px;
+    border-radius: 5px;
+
+  }
+  
+  .nav__links {
+    list-style: none;
+    display: flex;
+  }
+  
+  .nav__links li {
+    padding: 0px 20px;
+  }
+  
+  .nav__links li a {
+    transition: color 0.3s ease 0s;
+  }
+  
+  .nav__links li a:hover {
+    color: grey;
+  }

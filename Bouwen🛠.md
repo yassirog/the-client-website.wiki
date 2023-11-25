@@ -107,6 +107,6 @@ Bewijs van Code conventies:
   
   .nav__links li a:hover {
     color: grey;
-  } `
+  } ```
 
 Eerste vier code conventies worden hier laten zien, door middel van 1 witregel, alle classes in het engels, spatie na propertie in CSS en gebruik van kebab case.

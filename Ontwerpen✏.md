@@ -2,6 +2,7 @@
 Voordat ik begon met het bouwen van de site was ik begonnen met te schetsen maken. Ik probeerde verschillende layouts en heb uiteindelijk voor eentje gekozen die ik het mooist vond passen.
 
 **Layouts**
+
 Ik merkte bij mijn Layouts dat ik steeds meer moeite erin stopte bij elke nieuwe layout. Hierdoor had ik een meer helder beeld van hoe mijn site eruit moest zien. Ook varieërde ik met methodes bijvoorbeeld bij 1 layout foto's te schrijven en bij een andere layout te tekenen.
 
 De layouts:
@@ -12,6 +13,7 @@ De layouts:
 ![image](https://github.com/yassirog/the-client-website/assets/144006281/ff430c21-d6c6-4e33-9ad0-3bd56d84e24f)
 
 **Final layout**
+
 Bij de laatste layout heb ik het er een breakdown-schets van gemaakt. Dit betekent dus dat ik code elementen heb toegevoegd bij de schets. Dit verduidelijkt het beeld voor mij en diegene die mijn schetsen ziet.
 
 ![image](https://github.com/yassirog/the-client-website/assets/144006281/fc778c6e-c11d-4ab1-999b-584461ec36f0)
